@@ -17,7 +17,7 @@ spec:
   - name: iiif-role
   images:
   - name: ghcr.io/elifesciences/cantaloupe
-    newTag: 20261130052827.0.0-gc8a8eed-46359801666-1-5.0.7 # {"$imagepolicy": "journal--test:cantaloupe-stable:tag"}
+    newTag: 20261130225752.0.0-gdb7fdfd-46532152135-1-5.0.7 # {"$imagepolicy": "journal--test:cantaloupe-stable:tag"}
   - name: ghcr.io/elifesciences/cantaloupe-caddy
     newTag: 20261130052827.0.0-gc8a8eed-46359801666-1-v2.11.9 # {"$imagepolicy": "journal--test:cantaloupe-caddy-stable:tag"}
   postBuild:
