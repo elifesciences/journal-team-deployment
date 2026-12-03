@@ -14,7 +14,7 @@ spec:
   targetNamespace: journal--prod
   images:
     - name: ghcr.io/elifesciences/basex-validator # {"$imagepolicy": "journal--prod:basex-validator:name"}
-      newTag: 20261130142347.0.0-g79db15b-46438454835-1 # {"$imagepolicy": "journal--prod:basex-validator:tag"}
+      newTag: 20261203113511.0.0-gdf0c1de-47097325071-1 # {"$imagepolicy": "journal--prod:basex-validator:tag"}
   postBuild:
     substitute:
       replicas: "2"
