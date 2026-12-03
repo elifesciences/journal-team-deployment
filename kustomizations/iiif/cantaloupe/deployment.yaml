@@ -65,16 +65,19 @@ spec:
               containerPort: 8182
               protocol: TCP
           readinessProbe:
-            tcpSocket:
-              port: cantaloupe
-          livenessProbe:
             httpGet:
               path: /iiif/2/lax:96357%2Felife-96357-fig2-figsupp1-v1.tif/full/full/0/default.jpg
               port: cantaloupe
             initialDelaySeconds: 10
             periodSeconds: 5
             failureThreshold: 10
-            timeoutSeconds: 2
+            timeoutSeconds: 5
+          livenessProbe:
+            tcpSocket:
+              port: cantaloupe
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
           volumeMounts:
             - name: iiif-journal-delegate-volume
               mountPath: /delegate/journal_delegate.rb
