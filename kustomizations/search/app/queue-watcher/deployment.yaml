@@ -16,7 +16,7 @@ spec:
             memory: "250Mi"
             cpu: "150m"
           limits:
-            memory: "250Mi"
+            memory: "400Mi"
         volumeMounts:
         - name: config-volume
           mountPath: /app/config.php
