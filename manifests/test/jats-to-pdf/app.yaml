@@ -14,7 +14,7 @@ spec:
   targetNamespace: journal--test
   images:
   - name: ghcr.io/elifesciences/jats-to-pdf # {"$imagepolicy": "journal--test:jats-to-pdf-stable:name"}
-    newTag: main-e579bfd4-20261127.1017 # {"$imagepolicy": "journal--test:jats-to-pdf-stable:tag"}
+    newTag: main-d5a1f6a5-20261204.1558 # {"$imagepolicy": "journal--test:jats-to-pdf-stable:tag"}
   postBuild:
     substitute:
       env: test
