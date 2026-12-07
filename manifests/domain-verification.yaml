@@ -5,17 +5,6 @@ metadata:
   namespace: journal--prod
 spec:
   endpoints:
-    - dnsName: elifesciences.org
-      recordTTL: 60
-      recordType: TXT
-      targets:
-        - '"v=spf1 include:msubmit.net include:amazonses.com include:_spf.google.com include:143759941.spf05.hubspotemail.net ip4:89.16.178.40 ip4:52.1.30.155 ip4:15.206.111.219 ip4:54.157.66.202 ~all"'
-        - '"facebook-domain-verification=y5sr76d00pyaf6woqe2se51hmg6gnx"'
-        - '"_globalsign-domain-verification=-lBuNJDFRxDkLkNbYOLBU03PlWjnPqAzBPAVUokhAw"'
-        - '"google-site-verification=KremSxbUgGpKi1PDjVRtCWZ_LSkLK9fp3KGtS37Osm0"'
-        - '"google-site-verification=LLIowHvsq_SqKtE1jYTDTbTMoPVSYjzTEzCD2Ppf_uw"'
-        - '"google-site-verification=dLh_yxsy7flKSRCUGkwfOnIZ8FVA-NmsxYrm1jjLjDc"'
-        - '"google-site-verification=7LoKD582rbHyFayVnPhJ2zebBxKm0gUxqh-4yZDMVvI"'
     - dnsName: openai-business-claim.elifesciences.org
       recordTTL: 60
       recordType: TXT
