@@ -9,4 +9,4 @@ spec:
       recordTTL: 60
       recordType: TXT
       targets:
-        - '"openai-business-claim=dAFxJLwUwk1v0IbM-6F2EqOFXlmdlcmll6hZniZ6JqE"'
+        - '"openai-business-claim=jFGrZ5E7VW8GcQYHSt0dB2aOqPmZizk9dfwUsAUxXVU"'
