@@ -70,12 +70,19 @@ spec:
     resources:
       requests:
         memory: "${opensearch_manager_request_mem:-2938Mi}"
-        cpu: "${opensearch_manager_request_cpu:-100m}"
+        cpu: "${opensearch_manager_request_cpu:-500m}"
       limits:
         memory: "${opensearch_manager_limit_mem:-2938Mi}"
     roles:
     - "cluster_manager"
     diskSize: 5Gi
+    probes:
+      startup:
+        initialDelaySeconds: 10
+        periodSeconds: 20
+        timeoutSeconds: 5
+        successThreshold: 1
+        failureThreshold: 30
     topologySpreadConstraints:
     - maxSkew: 1
       topologyKey: kubernetes.io/hostname
@@ -99,12 +106,19 @@ spec:
     resources:
       requests:
         memory: "${opensearch_data_request_mem:-5102Mi}"
-        cpu: "${opensearch_data_request_cpu:-3500m}"
+        cpu: "${opensearch_data_request_cpu:-1000m}"
       limits:
         memory: "${opensearch_data_limit_mem:-5102Mi}"
     roles:
     - "data"
     diskSize: 30Gi
+    probes:
+      startup:
+        initialDelaySeconds: 10
+        periodSeconds: 20
+        timeoutSeconds: 5
+        successThreshold: 1
+        failureThreshold: 30
     topologySpreadConstraints:
     - maxSkew: 1
       topologyKey: kubernetes.io/hostname
