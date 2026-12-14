@@ -1,6 +1,0 @@
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  name: recommendations-ingress-fastcgi-params
-data:
-  SCRIPT_FILENAME: "/srv/recommendations/web/app_prod.php"
