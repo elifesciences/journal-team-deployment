@@ -6,7 +6,6 @@ resources:
 - secret-admin-creds.yaml
 - cluster.yaml
 - serviceaccount.yaml
-- servicemonitor.yaml
 - snapshotpolicy.yaml
 labels:
 - includeSelectors: true
