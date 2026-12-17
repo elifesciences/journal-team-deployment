@@ -14,7 +14,7 @@ spec:
   targetNamespace: journal--prod
   images:
   - name: ghcr.io/elifesciences/jats-ref-refinery # {"$imagepolicy": "journal--prod:jats-ref-refinery-stable:name"}
-    newTag: main-fa15dc5b-20261127.1012 # {"$imagepolicy": "journal--prod:jats-ref-refinery-stable:tag"}
+    newTag: main-5cf69ddd-20261217.0927 # {"$imagepolicy": "journal--prod:jats-ref-refinery-stable:tag"}
   postBuild:
     substitute:
       env: prod
