@@ -14,7 +14,7 @@ spec:
   targetNamespace: journal--prod
   images:
     - name: ghcr.io/elifesciences/journal # {"$imagepolicy": "journal--prod:journal-app-latest-feature-branch:name"}
-      newTag: feature-model-visual-changes-926da88cc1216cfdaebbb1e6878bdf361b53d552-20261231.1114 # {"$imagepolicy": "journal--prod:journal-app-latest-feature-branch:tag"}
+      newTag: feature-model-visual-changes-4110b86cff2a03523eee4a579398978da1fc3785-20261231.1143 # {"$imagepolicy": "journal--prod:journal-app-latest-feature-branch:tag"}
   nameSuffix: -content-preview
   patches:
     - patch: |
